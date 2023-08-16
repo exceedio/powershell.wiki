@@ -28,7 +28,8 @@ Now open a PowerShell prompt in the same location as the .json file above and ru
 
 ```
 Set-ExecutionPolicy Unrestricted -Scope Process
-iex ((irm https://raw.githubusercontent.com/exceedio/powershell/master/New-ExceedioADUser.ps1).Content)
+irm https://raw.githubusercontent.com/exceedio/powershell/master/New-ExceedioADUser.ps1 | Set-Content .\New-ExceedioADUser.ps1
+.\New-ExceedioADUser.ps1
 ```
 
 Answer the questions and verify that everything completes successfully.
